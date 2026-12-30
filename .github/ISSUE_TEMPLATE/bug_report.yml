@@ -1,0 +1,30 @@
+name: Bug Report
+description: Report a bug or rendering issue in ComfyUI-PersianText.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Clear description of the bug or unexpected text rendering.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Include the exact input text, font name, and node settings.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: ComfyUI version, OS, Python version, and Pillow version (including Raqm status if known).
+      placeholder: |
+        - OS:
+        - ComfyUI version:
+        - Python version:
+        - Pillow version:
+    validations:
+      required: true
